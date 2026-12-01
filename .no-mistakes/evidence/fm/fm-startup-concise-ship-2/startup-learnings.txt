@@ -1,0 +1,46 @@
+SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB - learnings part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+If this message reached you as a truncated preview, read the full output file the harness named before any other action.
+data/learnings.md
+--------------------------------------------------------------------------------
+# Learnings
+LEARN-TOKEN-OTTER-9021: always rebase before ship.
+- learning 1: check the gate before pushing.
+- learning 2: check the gate before pushing.
+- learning 3: check the gate before pushing.
+- learning 4: check the gate before pushing.
+- learning 5: check the gate before pushing.
+- learning 6: check the gate before pushing.
+- learning 7: check the gate before pushing.
+- learning 8: check the gate before pushing.
+- learning 9: check the gate before pushing.
+- learning 10: check the gate before pushing.
+- learning 11: check the gate before pushing.
+- learning 12: check the gate before pushing.
+- learning 13: check the gate before pushing.
+- learning 14: check the gate before pushing.
+- learning 15: check the gate before pushing.
+- learning 16: check the gate before pushing.
+- learning 17: check the gate before pushing.
+- learning 18: check the gate before pushing.
+- learning 19: check the gate before pushing.
+- learning 20: check the gate before pushing.
+- learning 21: check the gate before pushing.
+- learning 22: check the gate before pushing.
+- learning 23: check the gate before pushing.
+- learning 24: check the gate before pushing.
+- learning 25: check the gate before pushing.
+- learning 26: check the gate before pushing.
+- learning 27: check the gate before pushing.
+- learning 28: check the gate before pushing.
+- learning 29: check the gate before pushing.
+- learning 30: check the gate before pushing.
+- learning 31: check the gate before pushing.
+- learning 32: check the gate before pushing.
+- learning 33: check the gate before pushing.
+- learning 34: check the gate before pushing.
+- learning 35: check the gate before pushing.
+- learning 36: check the gate before pushing.
+- learning 37: check the gate before pushing.
+- learning 38: check the gate before pushing.
+- learning 39: check the gate before pushing.
+- learning 40: check the gate before pushing.

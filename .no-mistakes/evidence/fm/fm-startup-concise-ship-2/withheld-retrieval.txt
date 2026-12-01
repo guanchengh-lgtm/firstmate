@@ -1,0 +1,10 @@
+$ sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB/data/backlog.md'
+# Backlog
+
+## Queued
+rc= lines=      96
+$ sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB/data/projects.md'
+- proj-1 [no-mistakes] - a demo project number 1 with a moderately long description line (added 2026-07-01)
+- proj-2 [no-mistakes] - a demo project number 2 with a moderately long description line (added 2026-07-01)
+- proj-3 [no-mistakes] - a demo project number 3 with a moderately long description line (added 2026-07-01)
+rc= lines=      80

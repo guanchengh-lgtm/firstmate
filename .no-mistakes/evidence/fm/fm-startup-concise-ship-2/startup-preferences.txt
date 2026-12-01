@@ -1,0 +1,50 @@
+SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+If this message reached you as a truncated preview, read the full output file the harness named before any other action.
+data/captain-shared.md (shared, main-authoritative, read-only in secondmate homes)
+--------------------------------------------------------------------------------
+ABSENT
+
+data/captain.md
+--------------------------------------------------------------------------------
+# Captain preferences
+PREF-TOKEN-ZEBRA-4417: the captain likes terse replies.
+- preference line 1: keep answers short and use plain dashes.
+- preference line 2: keep answers short and use plain dashes.
+- preference line 3: keep answers short and use plain dashes.
+- preference line 4: keep answers short and use plain dashes.
+- preference line 5: keep answers short and use plain dashes.
+- preference line 6: keep answers short and use plain dashes.
+- preference line 7: keep answers short and use plain dashes.
+- preference line 8: keep answers short and use plain dashes.
+- preference line 9: keep answers short and use plain dashes.
+- preference line 10: keep answers short and use plain dashes.
+- preference line 11: keep answers short and use plain dashes.
+- preference line 12: keep answers short and use plain dashes.
+- preference line 13: keep answers short and use plain dashes.
+- preference line 14: keep answers short and use plain dashes.
+- preference line 15: keep answers short and use plain dashes.
+- preference line 16: keep answers short and use plain dashes.
+- preference line 17: keep answers short and use plain dashes.
+- preference line 18: keep answers short and use plain dashes.
+- preference line 19: keep answers short and use plain dashes.
+- preference line 20: keep answers short and use plain dashes.
+- preference line 21: keep answers short and use plain dashes.
+- preference line 22: keep answers short and use plain dashes.
+- preference line 23: keep answers short and use plain dashes.
+- preference line 24: keep answers short and use plain dashes.
+- preference line 25: keep answers short and use plain dashes.
+- preference line 26: keep answers short and use plain dashes.
+- preference line 27: keep answers short and use plain dashes.
+- preference line 28: keep answers short and use plain dashes.
+- preference line 29: keep answers short and use plain dashes.
+- preference line 30: keep answers short and use plain dashes.
+- preference line 31: keep answers short and use plain dashes.
+- preference line 32: keep answers short and use plain dashes.
+- preference line 33: keep answers short and use plain dashes.
+- preference line 34: keep answers short and use plain dashes.
+- preference line 35: keep answers short and use plain dashes.
+- preference line 36: keep answers short and use plain dashes.
+- preference line 37: keep answers short and use plain dashes.
+- preference line 38: keep answers short and use plain dashes.
+- preference line 39: keep answers short and use plain dashes.
+- preference line 40: keep answers short and use plain dashes.

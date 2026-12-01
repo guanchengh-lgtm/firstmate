@@ -1,0 +1,6 @@
+SessionStart:clear chars=621 part=learnings
+SessionStart:clear chars=791 part=preferences
+SessionStart:clear chars=9983 part=core
+SessionStart:startup chars=830 part=learnings
+SessionStart:startup chars=1287 part=preferences
+SessionStart:startup chars=9869 part=core

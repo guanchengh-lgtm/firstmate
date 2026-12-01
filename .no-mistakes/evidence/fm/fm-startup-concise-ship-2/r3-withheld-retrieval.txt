@@ -1,0 +1,14 @@
+$ bin/fm-tasks-axi.sh ready   (from WITHHELD backlog ready=3)
+count: 3
+ready[3]{id,state,kind,repo,title}:
+  heldblocked,queued,task,"-",held and blocked
+  heldonly,queued,task,"-",captain held
+  readyone,queued,task,"-",plain ready
+ready_public_followups: 0 delivery-ready obligations
+help[1]:
+  - Run `tasks-axi start <id>` to dispatch one of these
+exit=0
+
+$ sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV/data/projects.md'   (from WITHHELD projects)
+# Projects
+- firstmate - /tmp/x

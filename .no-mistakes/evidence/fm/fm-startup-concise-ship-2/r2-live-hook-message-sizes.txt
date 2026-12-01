@@ -1,0 +1,16 @@
+== startup (supervision host on, 40-task fleet, 80 wakes held)
+  preferences part stdout_chars=652  header=JZs - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  learnings part stdout_chars=477  header=piJZs - learnings part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  core part    stdout_chars=9352  header=lab.gpiJZs - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+== /clear re-emit (supervision host on)
+  learnings part stdout_chars=621  header=piJZs - learnings part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  preferences part stdout_chars=791  header=JZs - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  core part    stdout_chars=9880  header=lab.gpiJZs - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+== startup (supervision host off, 80 wakes inline)
+  preferences part stdout_chars=652  header=JZs - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  learnings part stdout_chars=477  header=piJZs - learnings part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  core part    stdout_chars=148137  header=lab.gpiJZs - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+== /clear re-emit (supervision host off, 40 wakes inline)
+  learnings part stdout_chars=621  header=piJZs - learnings part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  preferences part stdout_chars=791  header=JZs - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+  core part    stdout_chars=148600  header=lab.gpiJZs - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.

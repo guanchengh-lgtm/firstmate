@@ -1,0 +1,9 @@
+SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB - preferences part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+In a context re-emit, the preferences and learnings parts print data/captain-shared.md, data/captain.md, and data/learnings.md as one-line pointers; read each before work it governs.
+data/captain-shared.md (shared, main-authoritative, read-only in secondmate homes)
+--------------------------------------------------------------------------------
+ABSENT
+
+data/captain.md
+--------------------------------------------------------------------------------
+not reprinted in a context re-emit; read /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB/data/captain.md before work it governs

@@ -1,0 +1,143 @@
+SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+If this message reached you as a truncated preview, read the full output file the harness named before any other action.
+SESSION START - /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV
+
+LOCK
+--------------------------------------------------------------------------------
+error: another live firstmate session holds the lock (pid 78670, session 4659fc84-bb8c-4ebb-8771-26c3eb257917); operate read-only until resolved
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  READ-ONLY SESSION - FLEET LOCK OWNERSHIP WAS NOT VERIFIED
+●  error: another live firstmate session holds the lock (pid 78670, session 4659fc84-bb8c-4ebb-8771-26c3eb257917); operate read-only until resolved
+●  Skipping every mutating step: stale Herdr child cleanup,
+●  secondmate convergence, secondmate liveness, pending remote handoff retry,
+●  X-mode artifacts, fleet sync, and wake-queue drain. Detect-only bootstrap
+●  diagnostics and the rest of this read-only-safe digest still ran below.
+●  Operate read-only until this resolves - do not spawn, steer, merge, or
+●  otherwise mutate fleet state from this session.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HOME ROLE
+--------------------------------------------------------------------------------
+fm-role: user (default)
+
+BOOTSTRAP
+--------------------------------------------------------------------------------
+(silent - all good)
+
+WAKE QUEUE
+--------------------------------------------------------------------------------
+skipped (read-only session) - 2 record(s) remain queued because this session lacks verified fleet-lock ownership.
+WARNING: queued wakes pending - left untouched because this session lacks verified fleet-lock ownership.
+================================================================================
+SUPERVISION OPERATING INSTRUCTIONS - primary harness: claude
+================================================================================
+Current state:
+- Lock: read-only; do not drain, arm, spawn, steer, merge, or repair fleet state here.
+- Away/quiet mode: inactive.
+- X mode: inactive; use the default watcher cadence.
+- Supervision host: on; it takes away-posture wakes and, where the dialog mirror is verified, eligible attended wakes itself, and hands the rest to you (protocol from the Full protocol command at the end of this block).
+- Ordinary wake: the Stop-owned auto-arm (bin/fm-claude-stop-autoarm.sh) already owns watcher continuity; drain and handle the wake, and do not arm another cycle yourself.
+
+Mode: Claude Stop-hook-owned supervision.
+
+When this session owns supervision and away mode is not active:
+1. Drain first with `bin/fm-wake-drain.sh`.
+   After handling all emitted wakes and reconciling open decisions and unread status lines, run the exact `--ack-through` command printed as `WAKE_ACK_REQUIRED`; until then the work remains durable for idempotent re-handling after interruption.
+2. Routine watcher arm and re-arm are owned by the Stop `asyncRewake` hook (`bin/fm-claude-stop-autoarm.sh`), never by you.
+   Every turn end while supervision is needed launches or attaches one home-scoped watcher cycle with no model command and no model tokens.
+   An actionable close wakes you through the hook's exit-2 rewake, delivered as a `Stop hook feedback` message.
+3. On a `Stop hook feedback` wake (`signal:`, `stale:`, `check:`, or `heartbeat`), run `bin/fm-wake-drain.sh` first and handle the wake.
+   Do not run `bin/fm-watch-arm.sh` after an ordinary wake; the next turn end re-arms automatically when supervision is still needed.
+   Do not invent a wake from an attach-status line alone; drain and act only on real wake records, the drain's `OPEN DECISIONS` and `UNREAD STATUS` entries, or a real watcher reason line.
+
+Full protocol: bin/fm-supervision-instructions.sh --harness claude --read-only 1 --afk 0 --afk-mode away --x-mode 0
+
+================================================================================
+FLEET STATE
+================================================================================
+One row per task. Records: state/<id>.meta and state/<id>.status (wake history, not current state).
+Current state: bin/fm-crew-state.sh <id>; whole fleet: bin/fm-fleet-view.sh.
+endpoint=ERROR means the read died or hit its 10s bound; NO-WINDOW means no window is recorded.
+fleet-1 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-10 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-11 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-12 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-13 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-14 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-15 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-16 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-17 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-18 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-19 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-2 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-20 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-21 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-22 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-23 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-24 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-25 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-26 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-27 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-28 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-29 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-3 kind=ship project=firstmate endpoint=DEAD last=working age=15m pr=- decisions=-
+fleet-30 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-31 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-32 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-33 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-34 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-35 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-36 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-37 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-38 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-39 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-4 kind=ship project=firstmate endpoint=DEAD last=done age=- pr=- decisions=-
+fleet-40 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-5 kind=ship project=firstmate endpoint=DEAD last=working age=- pr=- decisions=-
+fleet-6 kind=ship project=firstmate endpoint=DEAD last=blocked age=- pr=- decisions=default
+fleet-7 kind=ship project=firstmate endpoint=DEAD last=working age=- pr=- decisions=-
+fleet-8 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+fleet-9 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-
+Orphan status logs: none
+
+AFK
+--------------------------------------------------------------------------------
+absent
+
+================================================================================
+NETWORK CHECKS
+================================================================================
+skipped (read-only session) - GitHub authentication, project clone refresh,
+secondmate liveness and convergence, and pending handoff delivery were not run.
+They need the fleet lock, and this session must not spawn, steer, or merge, so it
+has no action they would gate. The session holding the lock runs them.
+
+================================================================================
+CONTEXT
+================================================================================
+
+data/backlog.md
+--------------------------------------------------------------------------------
+WITHHELD backlog in_flight=1 held=1 blocked=1 ready=3 :: sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV/data/backlog.md'
+done rows omitted: 0
+
+data/projects.md
+--------------------------------------------------------------------------------
+WITHHELD projects :: sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV/data/projects.md'
+
+data/secondmates.md
+--------------------------------------------------------------------------------
+ABSENT
+If preferences are absent, read data/captain-shared.md and data/captain.md now.
+If the learnings message is absent, read data/learnings.md now.
+
+================================================================================
+NEXT STEP
+================================================================================
+This session did not acquire the fleet lock. Stay read-only: do not arm,
+drain, spawn, steer, merge, or repair fleet state from here. Only a session
+with verified fleet-lock ownership may perform mutable follow-up.
+
+WITHHELD lines above name a read-only command for each omission.
+Captain preferences and learnings are separate messages unless this run used --part all.
+

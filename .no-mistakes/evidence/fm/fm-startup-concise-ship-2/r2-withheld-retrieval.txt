@@ -1,0 +1,18 @@
+$ bin/fm-tasks-axi.sh ready   (WITHHELD backlog ready=35)
+count: 35
+ready[35]{id,state,kind,repo,title}:
+  ready-00,queued,task,"-",ready task 00
+  ready-01,queued,task,"-",ready task 01
+  ready-02,queued,task,"-",ready task 02
+  ready-03,queued,task,"-",ready task 03
+  ready-04,queued,task,"-",ready task 04
+  ready-05,queued,task,"-",ready task 05
+  ready-06,queued,task,"-",ready task 06
+  ready-07,queued,task,"-",ready task 07
+  ready-08,queued,task,"-",ready task 08
+  ready-09,queued,task,"-",ready task 09
+
+$ sed -n p '/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.gpiJZs/data/projects.md'   (WITHHELD projects)
+# Projects
+
+- firstmate - /tmp/none

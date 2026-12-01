@@ -1,0 +1,10 @@
+SessionStart:clear stdout_chars=285 first=bin: ~/.local/bin/gh-axi
+SessionStart:clear stdout_chars=352 first=/last30days: Ready — 4 sources active.
+SessionStart:clear stdout_chars=791 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - preferences part, bu
+SessionStart:clear stdout_chars=621 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - learnings part, budg
+SessionStart:clear stdout_chars=49287 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - core part, budget 85
+SessionStart:startup stdout_chars=285 first=bin: ~/.local/bin/gh-axi
+SessionStart:startup stdout_chars=352 first=/last30days: Ready — 4 sources active.
+SessionStart:startup stdout_chars=830 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - learnings part, budg
+SessionStart:startup stdout_chars=1287 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - preferences part, bu
+SessionStart:startup stdout_chars=51502 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - core part, budget 85

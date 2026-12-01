@@ -1,0 +1,5 @@
+SessionStart:startup hook_success stdout_chars=285 first=bin: ~/.local/bin/gh-axi
+SessionStart:startup hook_success stdout_chars=352 first=/last30days: Ready — 4 sources active.
+SessionStart:startup hook_success stdout_chars=830 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - learnings part, budget 8500 by
+SessionStart:startup hook_success stdout_chars=1287 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - preferences part, budget 8500 
+SessionStart:startup hook_success stdout_chars=51502 first=SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.Y6uZzV - core part, budget 8500 bytes; 

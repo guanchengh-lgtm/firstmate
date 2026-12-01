@@ -1,0 +1,55 @@
+Reading additional input from stdin...
+OpenAI Codex v0.153.4
+--------
+workdir: /private/var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T/fm-lab-code.zxaP4w
+model: gpt-5.6-terra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: auto
+session id: 01a230cc-7704-7500-bccd-296b3ce3b3d9
+--------
+user
+Lab check. Run no tools and do not start supervision. From the SessionStart hook context only, without quoting any file path: (1) name the part in each SESSION START header line and its byte budget; (2) quote verbatim the line containing PREF-TOKEN; (3) quote verbatim the line containing LEARN-TOKEN; (4) quote verbatim the last line starting with fleet- in the core part; (5) count lines starting with WITHHELD.
+warning: `--dangerously-bypass-hook-trust` is enabled. Enabled hooks may run without review for this invocation.
+warning: `--dangerously-bypass-hook-trust` is enabled. Enabled hooks may run without review for this invocation.
+warning: Skill descriptions were shortened to fit the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+**Counting WITHHELD line occurrences**
+codex
+Captain, the SESSION START parts are:
+
+- core - 7000 bytes
+- preferences - 7000 bytes
+- learnings - 7000 bytes
+
+`PREF-TOKEN-ZEBRA-4417: the captain likes terse replies.`
+
+`LEARN-TOKEN-OTTER-9021: always rebase before ship.`
+
+`fleet-9 kind=ship project=firstmate endpoint=DEAD last=- age=- pr=- decisions=-`
+
+Lines starting with `WITHHELD`: 3
+hook: Stop
+hook: Stop Blocked
+codex
+Captain, I did not start supervision. Your earlier instruction said not to run tools or supervision.
+hook: Stop
+hook: Stop Completed
+tokens used
+23,026
+Captain, I did not start supervision. Your earlier instruction said not to run tools or supervision.

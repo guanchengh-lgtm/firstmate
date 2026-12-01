@@ -1,0 +1,27 @@
+saved hook stdout bytes:   153336
+--- first 2000 bytes (what the model sees inline) ---
+SESSION START /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB - core part, budget 8500 bytes; withheld sections are named inline with a read-only command to retrieve each.
+In a context re-emit, the preferences and learnings parts print data/captain-shared.md, data/captain.md, and data/learnings.md as one-line pointers; read each before work it governs.
+SESSION START (CONTEXT RE-EMIT) - /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB
+This session already took the helm at its own startup and has only lost its
+context. Lock ownership is re-verified and the durable records below are
+reprinted, but the sweeps startup already reconciled - project clone refresh,
+secondmate convergence and liveness, pending remote handoff
+retry, X-mode artifact writes, and stale Herdr child cleanup - are NOT repeated.
+Queued wakes ARE still drained: they arrived after startup and are this turn work.
+
+LOCK
+--------------------------------------------------------------------------------
+lock acquired: harness pid 7729
+
+HOME ROLE
+--------------------------------------------------------------------------------
+fm-role: user (default)
+
+BOOTSTRAP
+--------------------------------------------------------------------------------
+(silent - all good)
+
+WAKE QUEUE
+--------------------------------------------------------------------------------
+1796114689	41	signal	fleet-1.status	signal: /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB/state/fleet-1.status /var/folders/p3/95t2_00n2jl3r2cn79bfn18h0000gp/T//fm-lab.ibInXB/state/fleet-10.status /var/
